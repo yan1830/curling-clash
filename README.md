@@ -1,5 +1,7 @@
 # Curling Clash
 
+
+
 A complete, offline, single-file browser curling game (`index.html`, no dependencies, no network).
 
 ## What it is
@@ -23,3 +25,4 @@ opponent's best stone scores a point.
 Hand-drawn canvas ice: pebbled surface, hog line, hack, four-ring house, shaded granite
 stones with rotating handles, power meter, live scoreboard and contextual commentary.
 Works with mouse or touch; just open `index.html`.
+[![make.fun](https://img.shields.io/badge/make.fun-curling%20bounty-ff69b4)](https://make.fun/bounty/best-curling-game-20261228-2125) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)

@@ -26,3 +26,6 @@ Hand-drawn canvas ice: pebbled surface, hog line, hack, four-ring house, shaded 
 stones with rotating handles, power meter, live scoreboard and contextual commentary.
 Works with mouse or touch; just open `index.html`.
 [![make.fun](https://img.shields.io/badge/make.fun-curling%20bounty-ff69b4)](https://make.fun/bounty/best-curling-game-20261228-2125) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+
+[![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125) [![rank](https://make.fun/badge/yan1830/curling-clash/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125) [![reward](https://make.fun/badge/yan1830/curling-clash/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
